@@ -32,5 +32,7 @@ Back home, Maya sits down to reflect on her day. She remembers her goal to read 
 
 # Business Requirements
 
+Help users create good habits, and break bad habits.
+
 # Use Cases
 
