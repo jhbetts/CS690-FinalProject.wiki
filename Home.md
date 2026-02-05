@@ -36,3 +36,7 @@ Help users create good habits, and break bad habits.
 
 # Use Cases
 
+> Add good and bad habits
+> > FR1
+
+
