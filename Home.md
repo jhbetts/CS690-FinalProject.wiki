@@ -35,8 +35,8 @@ Back home, Maya sits down to reflect on her day. She remembers her goal to read 
 Create a game that helps users create good habits, and break bad habits.
 
 # Use Cases
-Add good and bad habits
-*  FR1
+Add and remove good and bad habits
+*  [FR1: Add Actions Menu](https://github.com/jhbetts/CS690-FinalProject/issues/1)
 ***
 
 Add occurrences of habits
@@ -45,5 +45,8 @@ Add occurrences of habits
 
 Check total habit score
 *  FR3
+
+Alert User to their score status on a schedule
+* FR4
 
 
