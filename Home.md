@@ -32,11 +32,18 @@ Back home, Maya sits down to reflect on her day. She remembers her goal to read 
 
 # Business Requirements
 
-Help users create good habits, and break bad habits.
+Create a game that helps users create good habits, and break bad habits.
 
 # Use Cases
+Add good and bad habits
+*  FR1
+***
 
-> Add good and bad habits
-> > FR1
+Add occurrences of habits
+*  FR2
+***
+
+Check total habit score
+*  FR3
 
 
