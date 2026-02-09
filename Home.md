@@ -47,12 +47,27 @@ Count occurrences of habits and apply that to desired score.
 * [FR: Apply scores to total](https://github.com/jhbetts/CS690-FinalProject/issues/7)
 ***
 
-Track and view habit scores
+View progress toward score
+* [FR: Display Current Score on Menu Header](link)
+* [FR: Score Detail Page](link)
+
+Track Habit Score History
 * [FR: Score reporting](https://github.com/jhbetts/CS690-FinalProject/issues/3)
 * [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9)
+***
 
 Alert User to their score status on a schedule
-* [FR: Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
+* [FR: Enable Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
+* [FR: Set Schedule](link)
 * [NFR: Limit alerts to one per day](https://github.com/jhbetts/CS690-FinalProject/issues/11)
+
+# Constraints
+* The UI will be console-based
+* You have to use dotnet latest version (10 Currently)
+
+# Prototype
+
+# Prioritization
+Requirements are prioritized by how critical they are to the achievement to the goal of helping users maintain good habits, and the order in which they are needed for basic functionality. For example, the Action Menu is high priority, because without it, no other function in the app can be used. Other requirements, like historical data reporting, is lower priority, because other functions do not rely on this one, and it is not required to achieve the business requirement. 
 
 
