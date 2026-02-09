@@ -39,7 +39,7 @@ Add and remove good and bad habits with desired number of occurrences per day.
 * [FR: Add Actions Menu](https://github.com/jhbetts/CS690-FinalProject/issues/1)
 * [FR: Add Habit ](https://github.com/jhbetts/CS690-FinalProject/issues/5)
 * [FR: Remove habit](https://github.com/jhbetts/CS690-FinalProject/issues/8)
-* NFR: System should be simple to use.
+* [NFR: System should be simple to use.](https://github.com/jhbetts/CS690-FinalProject/issues/10)
 ***
 
 Count occurrences of habits and apply that to desired score.
@@ -53,6 +53,6 @@ Track and view habit scores
 
 Alert User to their score status on a schedule
 * [FR: Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
-* NFR: Limit alerts to one per day
+* [NFR: Limit alerts to one per day](https://github.com/jhbetts/CS690-FinalProject/issues/11)
 
 
