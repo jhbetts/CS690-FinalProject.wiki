@@ -50,6 +50,7 @@ Count occurrences of habits and apply that to desired score.
 View progress toward score
 * [FR: Display Current Score on Menu Header](link)
 * [FR: Score Detail Page](link)
+***
 
 Track Habit Score History
 * [FR: Score reporting](https://github.com/jhbetts/CS690-FinalProject/issues/3)
