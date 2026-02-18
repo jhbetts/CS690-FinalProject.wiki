@@ -6,3 +6,9 @@
 
 # UC2: Count occurrences of habits and apply that to desired score.
 ![Untitled](https://github.com/user-attachments/assets/4a622f7a-c720-4f93-902b-ffcbf2c2cdc1)
+
+# UC3: View progress toward score
+
+# UC4: Track Habit Score History
+
+# UC5: Alert User to their score status on a schedule
