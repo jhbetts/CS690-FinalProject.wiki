@@ -4,4 +4,5 @@
 # UC1: Add and remove good and bad habits with desired number of occurrences per day.
 ![UML activity diagram](https://github.com/user-attachments/assets/1dc5f124-6662-4ed6-b88c-c614a4d34afe)
 
-# UC2
+# UC2: Count occurrences of habits and apply that to desired score.
+![Untitled](https://github.com/user-attachments/assets/4a622f7a-c720-4f93-902b-ffcbf2c2cdc1)
