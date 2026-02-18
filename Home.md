@@ -35,29 +35,29 @@ Back home, Maya sits down to reflect on her day. She remembers her goal to read 
 Create a game that helps users create good habits, and break bad habits.
 
 # Use Cases
-Add and remove good and bad habits with desired number of occurrences per day.
+UC1: Add and remove good and bad habits with desired number of occurrences per day.
 * [FR: Add Actions Menu](https://github.com/jhbetts/CS690-FinalProject/issues/1)
 * [FR: Add Habit ](https://github.com/jhbetts/CS690-FinalProject/issues/5)
 * [FR: Remove habit](https://github.com/jhbetts/CS690-FinalProject/issues/8)
 * [NFR: System should be simple to use.](https://github.com/jhbetts/CS690-FinalProject/issues/10)
 ***
 
-Count occurrences of habits and apply that to desired score.
+UC2: Count occurrences of habits and apply that to desired score.
 * [FR: Habit occurrence counting](https://github.com/jhbetts/CS690-FinalProject/issues/2)
 * [FR: Apply scores to total](https://github.com/jhbetts/CS690-FinalProject/issues/7)
 ***
 
-View progress toward score
+UC3: View progress toward score
 * [FR: Display Current Score on Menu Header](link)
 * [FR: Score Detail Page](link)
 ***
 
-Track Habit Score History
+UC4: Track Habit Score History
 * [FR: Score reporting](https://github.com/jhbetts/CS690-FinalProject/issues/3)
 * [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9)
 ***
 
-Alert User to their score status on a schedule
+UC5: Alert User to their score status on a schedule
 * [FR: Enable Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
 * [FR: Set Schedule](link)
 * [NFR: Limit alerts to one per day](https://github.com/jhbetts/CS690-FinalProject/issues/11)
