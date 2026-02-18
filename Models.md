@@ -11,5 +11,6 @@
 ![UML activity diagram (1)](https://github.com/user-attachments/assets/367029cc-6f19-40b8-86f3-897a2219469f)
 
 # UC4: Track Habit Score History
+![Untitled (1)](https://github.com/user-attachments/assets/1a72dba3-957c-4473-97c9-578780d016c7)
 
 # UC5: Alert User to their score status on a schedule
