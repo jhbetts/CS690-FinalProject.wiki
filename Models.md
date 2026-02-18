@@ -8,6 +8,7 @@
 ![Untitled](https://github.com/user-attachments/assets/4a622f7a-c720-4f93-902b-ffcbf2c2cdc1)
 
 # UC3: View progress toward score
+![UML activity diagram (1)](https://github.com/user-attachments/assets/367029cc-6f19-40b8-86f3-897a2219469f)
 
 # UC4: Track Habit Score History
 
