@@ -72,4 +72,38 @@ UC5: Alert User to their score status on a schedule
 # Prioritization
 Requirements are prioritized by how critical they are to the achievement to the goal of helping users maintain good habits, and the order in which they are needed for basic functionality. For example, the Action Menu is high priority, because without it, no other function in the app can be used. Other requirements, like historical data reporting, is lower priority, because other functions do not rely on this one, and it is not required to achieve the business requirement. 
 
+# Data Storage Example
+```
+{
+  "habits": [
+    "habit1":{
+      "good": false,
+      "goal": 2,
+      "history": [
+        "1-1-2026": 2,
+        "1-2-2026": 3,
+        "1-3-2026": 1,
+        "1-4-2026": 1,
+        "1-5-2026": 0,
+        "1-6-2026": 2,
+        "1-7-2026": 4,
+      ]
+    },
+    "habit2":{
+      "good": true,
+      "goal": 2,
+      "history": [
+        "1-1-2026": 2,
+        "1-2-2026": 3,
+        "1-3-2026": 1,
+        "1-4-2026": 1,
+        "1-5-2026": 0,
+        "1-6-2026": 2,
+        "1-7-2026": 4,
+      ]
+    },
+  ]
+}
+```
+
 
