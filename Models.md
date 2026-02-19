@@ -1,5 +1,5 @@
 # Domain Model
-![Car and Driver Class Diagram (1)](https://github.com/user-attachments/assets/6184ab2d-6170-47ba-9527-19feb8aff726)
+![class model](https://github.com/user-attachments/assets/4beae204-a80b-4f5b-8581-e3753afb018f)
 
 # UC1: Add and remove good and bad habits with desired number of occurrences per day.
 ![Add habits activity diagram](https://github.com/user-attachments/assets/fbf49ffb-1c64-4736-82f9-583b01a7d15e)
