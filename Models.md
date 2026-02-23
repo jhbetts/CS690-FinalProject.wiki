@@ -1,8 +1,10 @@
 # Domain Model
-![class model](https://github.com/user-attachments/assets/4beae204-a80b-4f5b-8581-e3753afb018f)
+![class model (2)](https://github.com/user-attachments/assets/42825e62-bb8d-4c23-b9e6-d767ada978a2)
+
 
 # UC1: Add and remove good and bad habits with desired number of occurrences per day.
-![Add habits activity diagram](https://github.com/user-attachments/assets/fbf49ffb-1c64-4736-82f9-583b01a7d15e)
+![Add habits activity diagram (1)](https://github.com/user-attachments/assets/538d3085-2cb6-481b-b674-b97a8237500e)
+
 <img width="490" height="413" alt="image" src="https://github.com/user-attachments/assets/4fc5c8e9-09c6-4963-88c4-f06644db57a8" />
 <img width="490" height="413" alt="image" src="https://github.com/user-attachments/assets/39e981a6-f439-4210-a3b2-187c4f5a4937" />
 <img width="490" height="413" alt="image" src="https://github.com/user-attachments/assets/1951f3fb-5dde-4852-b7c7-b7c75b3c076d" />
@@ -19,7 +21,7 @@
 
 
 # UC4: Track Habit Score History
-![UC4_ Track Habit Score History](https://github.com/user-attachments/assets/12cc469a-92eb-4a8c-82b5-6950ac62fcac)
+![UC4_ Track Habit Score History (1)](https://github.com/user-attachments/assets/f007d47c-39c3-4acc-96b2-cb799a33ab0c)
 <img width="490" height="413" alt="image" src="https://github.com/user-attachments/assets/37f30a8d-e9b4-486e-8479-e70b3ecddc04" />
 <img width="536" height="448" alt="image" src="https://github.com/user-attachments/assets/ea0a55fd-0315-470f-99cc-62126c2fcdb2" />
 
