@@ -15,3 +15,5 @@ To add an occurrence of a habit, select the "Add Occurrence" menu option. From t
 To view the details of an existing habit, select the "View Habit Details" menu option. From there, select the habit that you would like to view. The name of the habit, your progress towards its goal/limit, and the good/bad quality of the habit will be displayed.
 
 To exit the application, select "Quit" from the main menu.
+
+# Development Documentation
