@@ -21,4 +21,9 @@ To exit the application, select "Quit" from the main menu.
 * .Net 10.0 or higher
 * Git
 
+## Getting started
+Clone the repository with `git clone "https://github.com/jhbetts/CS690-FinalProject.git"` or create a Codespace from the repository home page.
+
+***
+To run the app navigate to habit-game/Game and run `dotnet run` in the console.
 
