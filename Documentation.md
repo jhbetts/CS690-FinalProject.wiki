@@ -17,3 +17,8 @@ To view the details of an existing habit, select the "View Habit Details" menu o
 To exit the application, select "Quit" from the main menu.
 
 # Development Documentation
+## Pre-requisites
+* .Net 10.0 or higher
+* Git
+
+
