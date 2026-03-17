@@ -1,6 +1,6 @@
 # Deployment Documentation
 ## Prerequisite
-.Net 10.0
+[text](https://dotnet.microsoft.com/en-us/download)
 ## Deployment Instructions
 1. From the repository home page, download the most recent release. 
 2. Unzip the downloaded file.
