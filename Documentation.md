@@ -4,7 +4,8 @@
 ## Deployment Instructions
 1. From the repository home page, download the most recent release. 
 2. Unzip the downloaded file.
-3. From inside the folder where you unzipped the download to, run `dotnet Game.dll`
+3. Open the extracted file in the terminal.
+3. Run `dotnet Game.dll`
 
 # User Documentation
 This is a console based application that helps users track and achieve their habit goals. Users can add habits, track their occurrences, and apply this towards a total score. The goal of this application is to help users build good habits and break bad habits by gamifying the process.
