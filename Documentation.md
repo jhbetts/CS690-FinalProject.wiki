@@ -35,3 +35,5 @@ Clone the repository with `git clone "https://github.com/jhbetts/CS690-FinalProj
 ***
 To run the app navigate to habit-game/Game and run `dotnet run` in the console.
 
+To test, run `dotnet test` in the console.
+
