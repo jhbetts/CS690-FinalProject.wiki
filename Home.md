@@ -49,7 +49,7 @@ UC2: Count occurrences of habits and apply that to desired score.
 
 UC3: View progress toward score
 * [FR: Display Current Score on Menu Header](link) Closed
-* [FR: Score Detail Page](link)
+* [FR: Score Detail Page](https://github.com/jhbetts/CS690-FinalProject/issues/13)
 ***
 
 UC4: Track Habit Score History
@@ -59,7 +59,7 @@ UC4: Track Habit Score History
 
 UC5: Alert User to their score status on a schedule
 * [FR: Enable Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
-* [FR: Set Schedule](link)
+* [FR: Set a schedule for alerts](https://github.com/jhbetts/CS690-FinalProject/issues/12)
 * [NFR: Limit alerts to one per day](https://github.com/jhbetts/CS690-FinalProject/issues/11)
 
 # Constraints
