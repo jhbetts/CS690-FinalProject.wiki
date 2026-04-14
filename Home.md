@@ -38,7 +38,7 @@ Create a game that helps users create good habits, and break bad habits.
 UC1: Add and remove good and bad habits with desired number of occurrences per day.
 * [FR: Add Actions Menu](https://github.com/jhbetts/CS690-FinalProject/issues/1) Closed
 * [FR: Add Habit ](https://github.com/jhbetts/CS690-FinalProject/issues/5) Closed
-* [FR: Remove habit](https://github.com/jhbetts/CS690-FinalProject/issues/8) Closed
+* [FR: Remove habit](https://github.com/jhbetts/CS690-FinalProject/issues/6) Closed
 * [NFR: System should be simple to use.](https://github.com/jhbetts/CS690-FinalProject/issues/10)
 ***
 
@@ -48,12 +48,12 @@ UC2: Count occurrences of habits and apply that to desired score.
 ***
 
 UC3: View progress toward score
-* [FR: Display Current Score on Menu Header](link) Closed
+* [FR: Display total score in a header](https://github.com/jhbetts/CS690-FinalProject/issues/3)
 * [FR: Score Detail Page](https://github.com/jhbetts/CS690-FinalProject/issues/13)
 ***
 
 UC4: Track Habit Score History
-* [FR: Score reporting](https://github.com/jhbetts/CS690-FinalProject/issues/3)
+* [FR: Display score for individual habits](https://github.com/jhbetts/CS690-FinalProject/issues/14)
 * [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9)
 ***
 
