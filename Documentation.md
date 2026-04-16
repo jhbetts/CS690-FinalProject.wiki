@@ -34,7 +34,7 @@ Email alerts are sent via a third-party SMTP email server. This has been tested 
 * SMPT Port: 587
 * SSL/TSL Required: yes
  
-To exit the application, select "Quit" from the main menu.
+To exit the application, select "Quit" from the main menu, or type ctrl+C at any time.
 
 # Development Documentation
 ## Pre-requisites
