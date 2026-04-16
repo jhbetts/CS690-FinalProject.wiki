@@ -27,8 +27,13 @@ To view the details of an existing habit, select the "View Habit Details" menu o
 To add alerts, select the "Create New Alert" menu option. Next, enter the email that you would like to receive the alerts, and the desired time to send the alerts in 24-hour format. This feature requires that the app is running at the specified time, so it is recommending that the app is run on an always-on device, like a local or cloud server.
 
 ### Setting up the service
-Email alerts are sent via a third-party SMTP email server. This has been tested using Gmail, and the details on setting that up inside Gmail can be found [here](https://knowledge.workspace.google.com/admin/gmail/send-email-from-a-printer-scanner-or-app) under "Option 2: Send email with the Gmail SMTP server". This feature has been tested by setting the port to 587.
-
+Email alerts are sent via a third-party SMTP email server. This has been tested using Gmail, and the details on setting that up inside Gmail can be found [here](https://knowledge.workspace.google.com/admin/gmail/send-email-from-a-printer-scanner-or-app) under "Option 2: Send email with the Gmail SMTP server". This feature has been tested with the following settings:
+* SMTP Server URL: "smtp.gmail.com"
+* SMTP Server Username: your-gmail-address
+* SMTP Server Password: app-password-generated-by-gmail
+* SMPT Port: 587
+* SSL/TSL Required: yes
+ 
 To exit the application, select "Quit" from the main menu.
 
 # Development Documentation
