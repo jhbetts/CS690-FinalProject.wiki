@@ -48,18 +48,18 @@ UC2: Count occurrences of habits and apply that to desired score.
 ***
 
 UC3: View progress toward score
-* [FR: Display total score in a header](https://github.com/jhbetts/CS690-FinalProject/issues/3)
-* [FR: Score Detail Page](https://github.com/jhbetts/CS690-FinalProject/issues/13)
+* [FR: Display total score in a header](https://github.com/jhbetts/CS690-FinalProject/issues/3) Closed
+* [FR: Score Detail Page](https://github.com/jhbetts/CS690-FinalProject/issues/13) Closed
 ***
 
 UC4: Track Habit Score History
-* [FR: Display score for individual habits](https://github.com/jhbetts/CS690-FinalProject/issues/14)
-* [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9)
+* [FR: Display score for individual habits](https://github.com/jhbetts/CS690-FinalProject/issues/14) Closed
+* [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9) Closed
 ***
 
 UC5: Alert User to their score status on a schedule
-* [FR: Enable Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4)
-* [FR: Set a schedule for alerts](https://github.com/jhbetts/CS690-FinalProject/issues/12)
+* [FR: Enable Progress Alerts](https://github.com/jhbetts/CS690-FinalProject/issues/4) Closed
+* [FR: Set a schedule for alerts](https://github.com/jhbetts/CS690-FinalProject/issues/12) Closed
 * [NFR: Limit alerts to one per day](https://github.com/jhbetts/CS690-FinalProject/issues/11)
 
 # Constraints
