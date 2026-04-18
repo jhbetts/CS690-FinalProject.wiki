@@ -2,7 +2,7 @@
 ## Prerequisite
 [.Net 10.0](https://dotnet.microsoft.com/en-us/download)
 ## Deployment Instructions
-1. From the repository home page, download the most recent release. 
+1. Download the most recent [release](https://github.com/jhbetts/CS690-FinalProject/releases).
 2. Unzip the downloaded file.
 3. Open the extracted file in the terminal.
 3. Run `dotnet Game.dll`
