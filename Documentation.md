@@ -10,17 +10,31 @@
 # User Documentation
 This is a console based application that helps users track and achieve their habit goals. Users can add habits, track their occurrences, and apply this towards a total score. The goal of this application is to help users build good habits and break bad habits by gamifying the process.
 
-## Adding Habits
+## The Actions Menu
+The actions menu is your way to interact with the app. Different selections from the Actions Menu will take you to different features within the app.
+
+## Habits
+
+### Adding Habits
 To add a new habit, simply select the "Add Habit" menu option. From there you will enter the name of the habit, the goal or limit that you would like to set, and if this is a good or bad habit.
 
-## Removing Habits
-To remove a habit, select the "Remove Habit" menu option. From there, arrow to the habit you would like to remove and press "enter".
+#### Your Score
+The goals you give each habit, both "Good" and "Bad" will contribute to your total daily score. "Good" habits start the day with a score of 0, while "Bad" habits start with a score equal to your goal for that habit. For example: if you have a "Good" habit with a goal of 10, and a "Bad" habit with a goal of 2, your will start the day with a score of 2/12.
 
-## Add Occurrence
+### Add an Occurrence
 To add an occurrence of a habit, select the "Add Occurrence" menu option. From there, arrow to the habit that you would like to add an occurrence of. Adding occurrences of good habits will increase your score, while adding occurrences of bad habits will decrease your score. The only way to get a perfect score is to achieve your goal for all good habits, while having no occurrences of bad habits.
 
-## View Habit Details
+### View Habit Details
 To view the details of an existing habit, select the "View Habit Details" menu option. From there, select the habit that you would like to view. The name of the habit, your progress towards its goal/limit, and the good/bad quality of the habit will be displayed.
+
+### Score Details
+To view the details of an existing habit, select the "View Score Details" menu option. This page will display your current daily score, as well as the scores for each habit you have added.
+
+### The "scores" file
+Each time you close the app, your daily score will be saved to a file called "scores.json", which can be found in the file that you extracted when deploying the app. This file can be opened in text editors or browsers, and will keep a history of your daily score. Only one score exists per day, so if you close the app multiple times per day, the entry for the day will be overwritten with the most recent score.
+
+### Removing Habits
+To remove a habit, select the "Remove Habit" menu option. From there, arrow to the habit you would like to remove and press "enter".
 
 ## Alerts _New For 3.0.0_
 ### Creating an alert
