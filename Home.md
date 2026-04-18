@@ -53,7 +53,7 @@ UC3: View progress toward score
 ***
 
 UC4: Track Habit Score History
-* [FR: Display score for individual habits](https://github.com/jhbetts/CS690-FinalProject/issues/14) Closed
+* [FR: Habit Detail Page](https://github.com/jhbetts/CS690-FinalProject/issues/14) Closed
 * [FR: Output daily scores to file](https://github.com/jhbetts/CS690-FinalProject/issues/9) Closed
 ***
 
