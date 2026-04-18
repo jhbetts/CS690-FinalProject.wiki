@@ -10,7 +10,7 @@
 # User Documentation
 This is a console based application that helps users track and achieve their habit goals. Users can add habits, track their occurrences, and apply this towards a total score. The goal of this application is to help users build good habits and break bad habits by gamifying the process.
 
-## Adding Habits
+## Adding Habits**_ New Feature_**
 To add a new habit, simply select the "Add Habit" menu option. From there you will enter the name of the habit, the goal or limit that you would like to set, and if this is a good or bad habit.
 
 ## Removing Habits
