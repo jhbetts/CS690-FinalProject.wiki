@@ -22,7 +22,7 @@ To add an occurrence of a habit, select the "Add Occurrence" menu option. From t
 ## View Habit Details
 To view the details of an existing habit, select the "View Habit Details" menu option. From there, select the habit that you would like to view. The name of the habit, your progress towards its goal/limit, and the good/bad quality of the habit will be displayed.
 
-## Alerts _New Feature_
+## Alerts _New For 3.0.0_
 ### Creating an alert
 To add alerts, select the "Create New Alert" menu option. Next, enter the email that you would like to receive the alerts, and the desired time to send the alerts in 24-hour format. This feature requires that the app is running at the specified time, so it is recommending that the app is run on an always-on device, like a local or cloud server.
 
